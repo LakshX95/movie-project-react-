@@ -1,20 +1,11 @@
 import "./App.css";
-import MovieCard from "./components/MovieCard";
+import Home from "./pages/Home";
 
 function App() {
   return (
     <>
-      <Text display="Hello World!" />
+      <Home />
     </>
   );
 }
-
-function Text({ display }) {
-  return (
-    <div>
-      <h1>{display}</h1>
-    </div>
-  );
-}
-
 export default App;
